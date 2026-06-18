@@ -1,0 +1,23 @@
+# Generated output: audio pool, assembled sets, phase-0 experiments.
+# These are large binaries (multi-GB) and contain machine-local file paths.
+/library/
+/sets/
+/phase0/output/
+
+# User-supplied loop clips (drop your own .mp4/.mov/.webm here).
+# The directory is kept; its contents are not committed.
+/loops/*
+!/loops/.gitkeep
+
+# Dependencies
+node_modules/
+
+# macOS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+tmp/

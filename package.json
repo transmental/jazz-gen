@@ -1,0 +1,11 @@
+{
+  "name": "jazzgen",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "generate": "bun src/cli.ts generate",
+    "triage": "bun src/cli.ts triage",
+    "status": "bun src/cli.ts status",
+    "assemble": "bun src/cli.ts assemble"
+  }
+}
