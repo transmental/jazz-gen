@@ -61,6 +61,9 @@ function parseArgs(argv: string[]): Args {
     } else throw new Error(`unknown arg: ${a}`);
   }
   if (!Number.isInteger(args.count) || args.count < 1) throw new Error("--count must be >= 1");
+  if (args.duration[0] < 1 || args.duration[0] > args.duration[1]) {
+    throw new Error("--duration expects MIN-MAX with 1 <= MIN <= MAX");
+  }
   return args;
 }
 
@@ -189,6 +192,7 @@ function parseAssembleArgs(argv: string[]): AssembleArgs {
     else throw new Error(`unknown arg: ${a}`);
   }
   if (!Number.isInteger(args.minutes) || args.minutes < 5) throw new Error("--minutes must be >= 5");
+  if (!Number.isFinite(args.xfade) || args.xfade < 0) throw new Error("--xfade must be a number >= 0");
   return args;
 }
 
